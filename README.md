@@ -27,7 +27,10 @@ This Project helps auto restart the Project Zomboid Server, whenever finds a new
    ```sh
    git clone https://github.com/iimarky1234/PZomboid-Server-Auto-Update.git
    ```
-
+2. Install the requirements
+	```sh
+	pip install -r requirements
+	```
 
 
 <!-- USAGE EXAMPLES -->
@@ -58,19 +61,8 @@ LOOP_TIME: 20
 
 
 ### To run the script: 
-Linux:
-```sh
-source bin/activate
-```
 ```python
 python auto_reset.py
-```
-Windows:
-```
-bin/activate
-```
-```python
-py auto_reset.py
 ```
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
