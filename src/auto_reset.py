@@ -50,7 +50,7 @@ class PZ_autoupdate:
 
 if __name__ == '__main__' :
     # Load the config
-    with open('config.yaml') as data: config=yaml.load("config.json",Loader=yaml.FullLoader)
+    with open('config.yaml') as data: config=yaml.load(data,Loader=yaml.FullLoader)
     
     PZ=PZ_autoupdate(**config)
     
